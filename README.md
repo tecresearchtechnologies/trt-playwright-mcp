@@ -1,3 +1,42 @@
+# TRT Playwright MCP
+
+A TRT-maintained fork of [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp), preserving the upstream browser automation tools, accessibility snapshots, and MCP transports while adding TRT packaging and release workflows.
+
+**Developed by Brijesh Nishad | Full Stack Engineer**
+
+## TRT distribution
+
+- npm package: [`trt-playwright-mcp`](https://www.npmjs.com/package/trt-playwright-mcp)
+- Container image: `ghcr.io/tecresearchtechnologies/trt-playwright-mcp`
+- Source: [tecresearchtechnologies/trt-playwright-mcp](https://github.com/tecresearchtechnologies/trt-playwright-mcp)
+- Upstream: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
+- License: Apache-2.0. See [LICENSE](LICENSE).
+
+### Persistent browser profiles
+
+The upstream `--user-data-dir` option keeps cookies, local storage, and browser profile data between MCP sessions. Use a separate directory for each account or concurrent browser instance, mount it on persistent storage when using containers, and restrict filesystem permissions because it contains authentication material. Never commit browser profiles, cookies, storage-state files, or credentials to Git.
+
+Example:
+
+```bash
+npx -y trt-playwright-mcp@latest --user-data-dir "$HOME/.trt-playwright/profiles/work" --browser chromium
+```
+
+For another account, use a different profile directory. Do not run two browser processes against the same profile simultaneously.
+
+### Docker
+
+```bash
+docker run --rm -i --init --pull=always \
+  -v "$HOME/.trt-playwright/profiles/work:/home/pwuser/.cache/ms-playwright-mcp" \
+  ghcr.io/tecresearchtechnologies/trt-playwright-mcp:latest \
+  --headless --browser chromium --no-sandbox
+```
+
+See [TRT operations and client setup](docs/TRT-OPERATIONS.md) for MCP client configuration, persistent profile guidance, release tags, and security notes.
+
+---
+
 ## Playwright MCP
 
 A Model Context Protocol (MCP) server that provides browser automation capabilities using [Playwright](https://playwright.dev). This server enables LLMs to interact with web pages through structured accessibility snapshots, bypassing the need for screenshots or visually-tuned models.
