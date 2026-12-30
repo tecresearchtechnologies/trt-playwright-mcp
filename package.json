@@ -46,6 +46,7 @@
     "@types/node": "^24.3.0"
   },
   "bin": {
+    "trt-playwright-mcp": "cli.js",
     "playwright-mcp": "cli.js"
   }
 }
