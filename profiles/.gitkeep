@@ -1,0 +1,2 @@
+# Persistent browser profile data is stored here at runtime.
+# Never commit cookies, storage state, or profile contents.
