@@ -6,3 +6,9 @@ playwright-report/
 .DS_Store
 .env
 sessions/
+
+# Browser authentication data must never be committed.
+profiles/*
+!profiles/.gitkeep
+*.storage-state.json
+.auth/
