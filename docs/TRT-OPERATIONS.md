@@ -5,7 +5,7 @@
 Use the public npm package:
 
 ```bash
-npx -y trt-playwright-mcp@latest
+npx -y @trt-services/trt-playwright-mcp@latest
 ```
 
 The project retains the upstream Playwright MCP command-line options and tools. For a remote HTTP/SSE transport, configure `--port` and `--host` as documented in the upstream README.
@@ -15,8 +15,8 @@ The project retains the upstream Playwright MCP command-line options and tools. 
 Use one profile directory per account and per concurrent browser process:
 
 ```bash
-npx -y trt-playwright-mcp@latest --user-data-dir "$HOME/.trt-playwright/profiles/account-a"
-npx -y trt-playwright-mcp@latest --user-data-dir "$HOME/.trt-playwright/profiles/account-b"
+npx -y @trt-services/trt-playwright-mcp@latest --user-data-dir "$HOME/.trt-playwright/profiles/account-a"
+npx -y @trt-services/trt-playwright-mcp@latest --user-data-dir "$HOME/.trt-playwright/profiles/account-b"
 ```
 
 A persistent profile retains browser authentication state. Treat it like a password: keep it outside the repository, restrict access to the owning user, encrypt persistent disks/backups, and never share it between untrusted users. One browser process at a time may use a profile. For isolated short-lived contexts, use the upstream `--isolated` option and/or `--storage-state` as appropriate.
@@ -30,7 +30,7 @@ Generic stdio client configuration:
   "mcpServers": {
     "trt-playwright": {
       "command": "npx",
-      "args": ["-y", "trt-playwright-mcp@latest", "--user-data-dir", "/absolute/path/to/profile"]
+      "args": ["-y", "@trt-services/trt-playwright-mcp@latest", "--user-data-dir", "/absolute/path/to/profile"]
     }
   }
 }
