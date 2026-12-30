@@ -6,7 +6,7 @@ A TRT-maintained fork of [Microsoft Playwright MCP](https://github.com/microsoft
 
 ## TRT distribution
 
-- npm package: [`trt-playwright-mcp`](https://www.npmjs.com/package/trt-playwright-mcp)
+- npm package: [`trt-playwright-mcp`](https://www.npmjs.com/package/@trt-services/trt-playwright-mcp)
 - Container image: `ghcr.io/tecresearchtechnologies/trt-playwright-mcp`
 - Source: [tecresearchtechnologies/trt-playwright-mcp](https://github.com/tecresearchtechnologies/trt-playwright-mcp)
 - Upstream: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
@@ -19,7 +19,7 @@ The upstream `--user-data-dir` option keeps cookies, local storage, and browser 
 Example:
 
 ```bash
-npx -y trt-playwright-mcp@latest --user-data-dir "$HOME/.trt-playwright/profiles/work" --browser chromium
+npx -y @trt-services/trt-playwright-mcp@latest --user-data-dir "$HOME/.trt-playwright/profiles/work" --browser chromium
 ```
 
 For another account, use a different profile directory. Do not run two browser processes against the same profile simultaneously.
