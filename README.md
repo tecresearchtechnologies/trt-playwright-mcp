@@ -33,7 +33,7 @@ docker run --rm -i --init --pull=always \
   --headless --browser chromium --no-sandbox
 ```
 
-See [TRT operations and client setup](docs/TRT-OPERATIONS.md) for MCP client configuration, persistent profile guidance, release tags, and security notes.
+See [TRT operations and client setup](docs/TRT-OPERATIONS.md) for MCP client configuration, persistent profile guidance, release tags, and security notes. See [ChatGPT custom MCP setup](docs/CHATGPT-CONNECTOR.md) for remote HTTPS endpoint requirements.
 
 ---
 
