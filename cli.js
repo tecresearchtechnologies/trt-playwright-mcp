@@ -26,7 +26,7 @@ if (process.argv.includes('install-browser')) {
 }
 
 const packageJSON = require('./package.json');
-const p = program.version('Version ' + packageJSON.version).name('Playwright MCP');
+const p = program.version('Version ' + packageJSON.version).name('TRT Playwright MCP');
 tools.decorateMCPCommand(p, packageJSON.version);
 
 void program.parseAsync(process.argv);
