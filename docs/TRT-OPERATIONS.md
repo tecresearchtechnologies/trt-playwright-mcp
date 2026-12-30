@@ -38,6 +38,17 @@ Generic stdio client configuration:
 
 For OpenCode and other MCP clients, use the same command and arguments in that client's MCP server configuration. The exact config file location varies by client.
 
+## Docker Compose
+
+The included `docker-compose.yml` starts the HTTP transport bound to localhost only and mounts a persistent browser profile from `./profiles/default`:
+
+```bash
+docker compose up -d --build
+docker compose logs -f trt-playwright-mcp
+```
+
+The endpoint is local at `http://127.0.0.1:8931`. It is intentionally not exposed on a public interface. The upstream HTTP transport does not itself provide an authentication gateway in this setup; place it behind a separately configured authenticated TLS proxy or secure tunnel before any remote use. Never expose port 8931 directly to the internet.
+
 ## Container
 
 The repository Dockerfile builds the upstream Playwright MCP runtime. Published images are tagged with the release version and `latest`:
