@@ -1,20 +1,21 @@
 {
-  "name": "@playwright/mcp",
-  "version": "0.0.88",
-  "description": "Playwright Tools for MCP",
+  "name": "trt-playwright-mcp",
+  "version": "0.1.0",
+  "description": "TRT-maintained Microsoft Playwright MCP with persistent browser profiles and release automation",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/microsoft/playwright-mcp.git"
+    "url": "git+https://github.com/tecresearchtechnologies/trt-playwright-mcp.git"
   },
-  "homepage": "https://playwright.dev",
+  "homepage": "https://github.com/tecresearchtechnologies/trt-playwright-mcp",
   "engines": {
     "node": ">=20"
   },
   "author": {
-    "name": "Microsoft Corporation"
+    "name": "Brijesh Nishad",
+    "email": "tecresearchtechnologies@gmail.com"
   },
   "license": "Apache-2.0",
-  "mcpName": "io.github.microsoft/playwright-mcp",
+  "mcpName": "io.github.tecresearchtechnologies/trt-playwright-mcp",
   "scripts": {
     "lint": "node update-readme.js",
     "test": "playwright test",
