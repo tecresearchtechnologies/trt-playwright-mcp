@@ -28,7 +28,7 @@ For another account, use a different profile directory. Do not run two browser p
 
 ```bash
 docker run --rm -i --init --pull=always \
-  -v "$HOME/.trt-playwright/profiles/work:/home/pwuser/.cache/ms-playwright-mcp" \
+  -v "$HOME/.trt-playwright/profiles/work:/profile" \
   ghcr.io/tecresearchtechnologies/trt-playwright-mcp:latest \
   --headless --browser chromium --no-sandbox
 ```
