@@ -1,5 +1,5 @@
 {
-  "name": "trt-playwright-mcp",
+  "name": "@trt-services/trt-playwright-mcp",
   "version": "0.1.0",
   "description": "TRT-maintained Microsoft Playwright MCP with persistent browser profiles and release automation",
   "repository": {
