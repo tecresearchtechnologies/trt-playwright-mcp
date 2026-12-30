@@ -6,7 +6,7 @@ A TRT-maintained fork of [Microsoft Playwright MCP](https://github.com/microsoft
 
 ## TRT distribution
 
-- npm package: [`trt-playwright-mcp`](https://www.npmjs.com/package/@trt-services/trt-playwright-mcp)
+- npm package: [`@trt-services/trt-playwright-mcp`](https://www.npmjs.com/package/@trt-services/trt-playwright-mcp)
 - Container image: `ghcr.io/tecresearchtechnologies/trt-playwright-mcp`
 - Source: [tecresearchtechnologies/trt-playwright-mcp](https://github.com/tecresearchtechnologies/trt-playwright-mcp)
 - Upstream: [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)
@@ -30,7 +30,7 @@ For another account, use a different profile directory. Do not run two browser p
 docker run --rm -i --init --pull=always \
   -v "$HOME/.trt-playwright/profiles/work:/profile" \
   ghcr.io/tecresearchtechnologies/trt-playwright-mcp:latest \
-  --headless --browser chromium --no-sandbox
+  --headless --browser chromium --no-sandbox --user-data-dir /profile
 ```
 
 See [TRT operations and client setup](docs/TRT-OPERATIONS.md) for MCP client configuration, persistent profile guidance, release tags, and security notes. See [ChatGPT custom MCP setup](docs/CHATGPT-CONNECTOR.md) for remote HTTPS endpoint requirements.
