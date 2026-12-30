@@ -10,7 +10,7 @@
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "trt-playwright-mcp",
+      "identifier": "@trt-services/trt-playwright-mcp",
       "version": "0.1.0",
       "transport": {
         "type": "stdio"
