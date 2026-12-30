@@ -1,17 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.microsoft/playwright-mcp",
-  "description": "Playwright Tools for MCP",
+  "name": "io.github.tecresearchtechnologies/trt-playwright-mcp",
+  "description": "TRT-maintained Playwright MCP server with persistent browser profile guidance and upstream browser automation tools",
   "repository": {
-    "url": "https://github.com/microsoft/playwright-mcp",
+    "url": "https://github.com/tecresearchtechnologies/trt-playwright-mcp",
     "source": "github"
   },
-  "version": "0.0.88",
+  "version": "0.1.0",
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "@playwright/mcp",
-      "version": "0.0.88",
+      "identifier": "trt-playwright-mcp",
+      "version": "0.1.0",
       "transport": {
         "type": "stdio"
       }
